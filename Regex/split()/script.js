@@ -1,0 +1,11 @@
+const str = "red,green,blue,yellow:mazenta:cyan";
+const colors = str.split(/(?:,|:)/);
+console.log(colors);
+const chars = str.split("");
+console.log(chars);
+const copy = str.split();
+console.log(copy);
+const str2 = "あいうえお😀";
+// const unicode = str2.split("");
+const unicode = str2.split(/(?:)/u);
+console.log(unicode);
